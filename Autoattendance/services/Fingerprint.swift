@@ -2,8 +2,8 @@
 //  Fingerprint.swift
 //  Autoattendance
 //
-//  Created by Maaz Asim Taimuri on 5/31/20.
-//  Copyright © 2020 Maaz Asim Taimuri. All rights reserved.
+//  Created by Alishba on 5/31/20.
+//  Copyright © 2023 Alishba. All rights reserved.
 //
 
 import Foundation

@@ -260,7 +260,7 @@
 			attributes = {
 				LastSwiftUpdateCheck = 1130;
 				LastUpgradeCheck = 1130;
-				ORGANIZATIONNAME = "Maaz Asim Taimuri";
+				ORGANIZATIONNAME = "Alishba";
 				TargetAttributes = {
 					80884B30242F9433000F4AEC = {
 						CreatedOnToolsVersion = 11.3.1;

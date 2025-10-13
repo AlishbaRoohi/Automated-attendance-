@@ -236,7 +236,7 @@
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Color Fill 3" translatesAutoresizingMaskIntoConstraints="NO" id="EGr-kQ-V3g">
                                 <rect key="frame" x="131" y="124" width="113" height="60.5"/>
                             </imageView>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Screen Shot 2020-04-05 at 7.17.20 AM" translatesAutoresizingMaskIntoConstraints="NO" id="QwP-3A-j2Y">
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Screen Shot 2023-04-05 at 7.17.20 AM" translatesAutoresizingMaskIntoConstraints="NO" id="QwP-3A-j2Y">
                                 <rect key="frame" x="67" y="269.5" width="241" height="128"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="128" id="1yR-QR-dge"/>
@@ -416,7 +416,7 @@
         <image name="Background" width="720" height="364"/>
         <image name="Color Fill 3" width="618" height="318"/>
         <image name="Join Class Screen" width="750" height="1334"/>
-        <image name="Screen Shot 2020-04-05 at 7.17.20 AM" width="886" height="290"/>
+        <image name="Screen Shot 2023-04-05 at 7.17.20 AM" width="886" height="290"/>
         <image name="student-working-786a61244ee2f073c3e0e30ddaf12868" width="2560" height="1108"/>
     </resources>
 </document>
